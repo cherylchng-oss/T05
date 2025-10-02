@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>D3 Charts Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>D3 Charts Dashboard</h1>
+    <h2>TV Power Consumption</h2>
+  </header>
+
+  <main class="dashboard">
+    <section>
+      <h3>Scatter Plot: Energy Consumption vs Star Rating</h3>
+      <div id="scatter"></div>
+    </section>
+
+    <section>
+      <h3>Line Chart: Spot Power Prices (1998–2024)</h3>
+      <div id="line"></div>
+    </section>
+
+    <section>
+      <h3>Bar Chart: 55-inch TVs by Screen Technology</h3>
+      <div id="bar"></div>
+    </section>
+
+    <section>
+      <h3>Donut Chart: Energy Consumption (All TVs)</h3>
+      <div id="donut"></div>
+    </section>
+  </main>
+
+  <script src="js/scatter.js"></script>
+  <script src="js/line.js"></script>
+  <script src="js/bar.js"></script>
+  <script src="js/donut.js"></script>
+</body>
+</html>
